@@ -10,6 +10,6 @@ Prerequisites:
 
 Run the Storybook dev server and every Storybook CLI command from the same working directory: the package where Storybook is installed (in a monorepo often a leaf package such as `packages/ui`).
 
-Run `npx storybook skills ui-review` in a command of its own, without `head` or `tail`, and read its output: how to use the running Storybook dev server, and the commands that find the stories to show, of a change or of the components the user names, and create a review of them.
+Run `npx storybook skills ui-review` on its own for the installed version's CLI reference. Use it to find the requested stories or those affected by the change and create a review on the project's local Storybook dev server.
 
-When you create a review, end your final answer with the three lines `review create` prints, unchanged, and mention the review link nowhere else in it.
+End your answer with the review heading, summary and local link from `review create`. Include the link only once.
