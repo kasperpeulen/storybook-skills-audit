@@ -3,15 +3,10 @@ name: storybook-setup
 description: Use this skill when Storybook is already installed and the user wants it set up for the project, with a working `preview` file and stories for its real components. To write or update the stories of a component, use `/write-stories` instead.
 ---
 
-Prerequisites:
+Check for a `storybook` dependency in `package.json` or a `.storybook/` directory. If neither exists, use `/storybook-init` for a new installation.
 
-1. Storybook is installed when `package.json` lists a `storybook` dependency, of any version, or the project has a `.storybook/` directory (hidden: `ls -a` lists it, `rg --files` does not). Only when it has neither, switch to `/storybook-init`.
-2. Storybook must be 11.0 or later. An 11.0 prerelease (`11.0.0-alpha.x`, `-beta.x` or `-rc.x`) or a canary build (`0.0.0-pr-*`) also counts. If an upgrade or repair is needed, explain why and ask for approval before using `/storybook-upgrade`. Resume setup afterwards.
+This guide requires Storybook 11.0 or later, including 11.0 prereleases and canary builds (`0.0.0-pr-*`). If an upgrade or repair is needed, explain why. Use `/storybook-upgrade` only with the user's approval, then resume setup.
 
-Run `npx storybook skills setup` on its own from the package where Storybook is installed. This prints the setup guide for the project's framework and Storybook version.
+In the package where Storybook is installed, run `npx storybook skills setup` on its own. The installed CLI prints a Markdown guide tailored to this project. The command itself does not install skills or edit the Storybook configuration.
 
-Read the full guide for details on the following tasks:
-
-1. Match the app's styles and providers in the Storybook preview.
-2. Write stories for the project's components, with mocks and interaction tests where appropriate.
-3. Run the story tests and type checker. Check the guide's "Done when" list and report any remaining failures.
+Read the full guide for the framework-specific details. Configure the preview to match the app's styles and providers, write stories for real components, and verify them against the "Done when" checklist, including passing story tests and type checks.
